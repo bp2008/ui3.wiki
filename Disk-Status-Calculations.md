@@ -22,21 +22,15 @@ This is a crude diagram I built to help wrap my own head around it.
 
 With this information, it is possible to build a visual diagram of disk usage, similar to that found in Blue Iris.
 
-## Examples
-
-Here is what you get in Blue Iris:  
-[![Blue Iris Disk Usage Diagram](http://i.imgur.com/bZ3KysN.png)](http://i.imgur.com/bZ3KysN.png)
-
-In UI3, I decided to use a pie chart instead:  
-[![UI3 Disk Usage Diagram](http://i.imgur.com/Pdi6wsP.png)](http://i.imgur.com/Pdi6wsP.png)
-
 ## Trouble Conditions
 
 If `bi_free` is less than `0`, then the allocation has been exceeded and there are more recordings than are supposed to be kept.  
 If `bi_free` is greater than `disk_free`, then there is an over-allocation error, meaning there isn't enough free space on disk for BI to fill its allocation.
 
-### Trouble Condition Examples
+## Examples
 
-This is how UI3 renders problematic conditions:
+Here is what you get in Blue Iris:  
+[![Blue Iris Disk Usage Diagram](http://i.imgur.com/bZ3KysN.png)](http://i.imgur.com/bZ3KysN.png)
 
-[![UI3 Disk Usage Trouble Conditions](http://i.imgur.com/RIxub1k.png)](http://i.imgur.com/RIxub1k.png)
+In UI3, I decided to use a pie chart instead.  Here is an example demonstrating a disk in a normal state, a disk in "Exceeded allocation" state, and a disk in "Overallocated" state:  
+[![UI3 Disk Usage Diagrams](http://i.imgur.com/NBTnqij.png)](http://i.imgur.com/NBTnqij.png)
