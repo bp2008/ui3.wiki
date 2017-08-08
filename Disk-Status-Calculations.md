@@ -35,4 +35,4 @@ Here is what you get in Blue Iris:
 
 In UI3, I decided to use a pie chart instead.  Here is an example demonstrating a disk in a normal state, a disk in "Exceeded allocation" state, and a disk in "Overallocated" state:
 
-[![UI3 Disk Usage Diagrams](http://i.imgur.com/NBTnqij.png)](http://i.imgur.com/NBTnqij.png)
+[![UI3 Disk Usage Diagrams]([img]http://i.imgur.com/NBTnqijl.png[/img])]([img]http://i.imgur.com/NBTnqijl.png[/img])
