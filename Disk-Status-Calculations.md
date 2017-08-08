@@ -32,7 +32,7 @@ In UI3, I decided to use a pie chart instead:
 
 ## Trouble Conditions
 
-If `bi_free` is less than 0, then the allocation has been exceeded and there are more recordings than are supposed to be kept.  
+If `bi_free` is less than `0`, then the allocation has been exceeded and there are more recordings than are supposed to be kept.  
 If `bi_free` is greater than `disk_free`, then there is an over-allocation error, meaning there isn't enough free space on disk for BI to fill its allocation.
 
 ### Trouble Condition Examples
