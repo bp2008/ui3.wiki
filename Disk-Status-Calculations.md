@@ -29,8 +29,10 @@ If `bi_free` is greater than `disk_free`, then there is an over-allocation error
 
 ## Examples
 
-Here is what you get in Blue Iris:  
+Here is what you get in Blue Iris:
+
 [![Blue Iris Disk Usage Diagram](http://i.imgur.com/bZ3KysN.png)](http://i.imgur.com/bZ3KysN.png)
 
-In UI3, I decided to use a pie chart instead.  Here is an example demonstrating a disk in a normal state, a disk in "Exceeded allocation" state, and a disk in "Overallocated" state:  
+In UI3, I decided to use a pie chart instead.  Here is an example demonstrating a disk in a normal state, a disk in "Exceeded allocation" state, and a disk in "Overallocated" state:
+
 [![UI3 Disk Usage Diagrams](http://i.imgur.com/NBTnqij.png)](http://i.imgur.com/NBTnqij.png)
