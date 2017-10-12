@@ -7,7 +7,6 @@ This page contains lists of features that I am considering or have considered im
 "Planned Features" are those which I intend to implement some day.
 
 * Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
-* Single-click in the clip player does play/pause.  Double-click enters fullscreen mode.  Single-click action only occurs after double-click timer expires unfulfilled.  See YouTube player behavior.
 * UI Settings dialog.
     * Button to forget saved credentials?
     * Checkbox for: Long press to open context menus (enabling this should disable longpress to set preset, which is available in the context menu anyway).  Affects few devices, e.g. samsung smart TV remote control
@@ -19,15 +18,6 @@ This page contains lists of features that I am considering or have considered im
 * Throttle rapid camera changes to prevent heavy Blue Iris server load, particularly for H.264 streams.
     * Maybe unnecessary since "fetch" streaming has been limited to 1 active connection at a time.  Needs re-evaluation.
     * This was never a problem for Jpeg streaming.
-* Dialogs that can use keyboard input should suppress other UI3 hotkeys.
-    * Currently there are none.
-* Deletion failure for single clips could be handled better.
-* Add URL parameters for loading a camera, group, or fullscreen mode.
-* Make PTZ presets work better on touchscreens.  Including the text box to set preset description on a phone. (android)
-* Implement JSON "users" command as a status panel like the Log panel.
-* Test large dialogs on phones.
-* Fix bug where incorrect stream length info is shown for clips in H.264 mode until the first frame is downloaded.
-* Implement "Copy image URL" with https://clipboardjs.com/
 * Preserve seek position and play/pause state when changing between player modules (N/A for live video).
 
 ## Possible Features
@@ -52,3 +42,18 @@ This page contains lists of features that I am considering or have considered im
 * Mouseover of clip thumbnail causing it to animate a preview of the clip, as seen in UI2.
     * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
+
+## Finished Features
+
+These features, once in a list above, have been completed.
+
+* Single-click in the clip player does play/pause.  Double-click enters fullscreen mode.  Single-click action only occurs after double-click timer expires unfulfilled.  See YouTube player behavior.
+* Dialogs that can use keyboard input should suppress other UI3 hotkeys.
+* Deletion failure for single clips could be handled better.
+* Add URL parameters for loading a camera, group, or fullscreen mode.
+    * Fullscreen mode couldn't be triggered by URL parameter, as browsers require user input to trigger the change.
+* Make PTZ presets work better on touchscreens.  Including the text box to set preset description on a phone. (android)
+* Implement JSON "users" command as a status panel like the Log panel.
+* Test large dialogs on phones.
+* Fix bug where incorrect stream length info is shown for clips in H.264 mode until the first frame is downloaded.
+* Implement "Copy image URL" with https://clipboardjs.com/
