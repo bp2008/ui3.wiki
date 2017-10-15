@@ -18,7 +18,6 @@ This page contains lists of features that I am considering or have considered im
 * Throttle rapid camera changes to prevent heavy Blue Iris server load, particularly for H.264 streams.
     * Maybe unnecessary since "fetch" streaming has been limited to 1 active connection at a time.  Needs re-evaluation.
     * This was never a problem for Jpeg streaming.
-* Preserve seek position and play/pause state when changing between player modules (N/A for live video).
 
 ## Possible Features
 
@@ -57,3 +56,4 @@ These features, once in a list above, have been completed.
 * Test large dialogs on phones.
 * Fix bug where incorrect stream length info is shown for clips in H.264 mode until the first frame is downloaded.
 * Implement "Copy image URL" with https://clipboardjs.com/
+* Preserve seek position and play/pause state when changing between player modules (N/A for live video).
