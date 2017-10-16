@@ -7,11 +7,6 @@ This page contains lists of features that I am considering or have considered im
 "Planned Features" are those which I intend to implement some day.
 
 * Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
-* UI Settings dialog.
-    * Button to forget saved credentials?
-    * Checkbox for: Long press to open context menus (enabling this should disable longpress to set preset, which is available in the context menu anyway).  Affects few devices, e.g. samsung smart TV remote control
-    * Idle Timeout (minutes).  Enabled by default, overridable in local overrides script.
-    * Option to force a particular UI scale/size.
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
 * Throttle rapid clip changes to prevent heavy Blue Iris server load.
@@ -57,3 +52,9 @@ These features, once in a list above, have been completed.
 * Fix bug where incorrect stream length info is shown for clips in H.264 mode until the first frame is downloaded.
 * Implement "Copy image URL" with https://clipboardjs.com/
 * Preserve seek position and play/pause state when changing between player modules (N/A for live video).
+* UI Settings dialog.
+    * Button to forget saved credentials.
+    * Checkbox for: Long press to open context menus (enabling this should disable longpress to set preset, which is available in the context menu anyway).  Affects few devices, e.g. samsung smart TV remote control
+    * Idle Timeout (minutes).  Enabled by default, overridable in local overrides script.
+    * Option to force a particular UI scale/size.
+    * Hotkey configuration
