@@ -8,10 +8,7 @@ This page contains lists of features that I am considering or have considered im
 
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
-* Throttle rapid clip changes to prevent heavy Blue Iris server load.
-* Throttle rapid camera changes to prevent heavy Blue Iris server load, particularly for H.264 streams.
-    * Maybe unnecessary since "fetch" streaming has been limited to 1 active connection at a time.  Needs re-evaluation.
-    * This was never a problem for Jpeg streaming.
+* Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
 
 ## Possible Features
 
@@ -35,6 +32,8 @@ This page contains lists of features that I am considering or have considered im
 * Mouseover of clip thumbnail causing it to animate a preview of the clip, as seen in UI2.
     * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
+* H.264 playback pipeline could be made to honor frame timestamps for rendering.  Currently, frames are just decoded and rendered as quickly as possible.
+    * I see little benefit to this because Blue Iris doesn't send data faster than it is intended to be viewed (no buffering ahead when streaming a recording).  It works fine as-is in all my tests.
 
 ## Finished Features
 
@@ -58,3 +57,5 @@ These features, once in a list above, have been completed.
     * Option to force a particular UI scale/size.
     * Hotkey configuration
 * Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
+* Throttle rapid clip changes to prevent heavy Blue Iris server load.
+* Throttle rapid camera changes to prevent heavy Blue Iris server load.
