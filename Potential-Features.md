@@ -9,11 +9,16 @@ This page contains lists of features that I am considering or have considered im
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
 * Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
+* Play audio for recordings when H.264 streaming is enabled.
+    * Add a volume control to the playback controls bar.
+    * Requires assistance from Blue Iris developer, as the modern audio streaming APIs are undocumented.
 
 ## Possible Features
 
 "Possible Features" are those which I may implement eventually, or not.  I have no immediate plans to do any of these things.
 
+* Show the playback controls in a limited fashion while live viewing on the Alerts/Clips tabs.
+    * Possibly show this during live view on any tab, and move the audio volume and Streaming Quality controls to it.
 * Multiple-server support (making the UI able to connect to other Blue Iris instances like UI2 can).
     * Not likely because it would force backwards compatibility and be a burden for ongoing maintenance.
     * I don't think most people would ever use it.
