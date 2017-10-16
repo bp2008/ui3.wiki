@@ -6,7 +6,6 @@ This page contains lists of features that I am considering or have considered im
 
 "Planned Features" are those which I intend to implement some day.
 
-* Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
 * Throttle rapid clip changes to prevent heavy Blue Iris server load.
@@ -58,3 +57,4 @@ These features, once in a list above, have been completed.
     * Idle Timeout (minutes).  Enabled by default, overridable in local overrides script.
     * Option to force a particular UI scale/size.
     * Hotkey configuration
+* Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
