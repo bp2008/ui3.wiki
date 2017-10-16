@@ -21,6 +21,25 @@ This page contains lists of features that I am considering or have considered im
     * Possibly show this during live view on any tab, and move the audio volume and Streaming Quality controls to it. 
         * Alternatively, float relevant controls when pointer is near, as done with Fullscreen button.  Less intrusive this way?
  Increases consistency between UI tabs.
+* Hide UI elements that can't ever be used by the current user.
+    * Requires support from Blue Iris, indicating which specific permissions are available to the session.
+* Get rid of the Live View tab and integrate its unique features elsewhere.
+    * If I implement the playback controls bar for live view, I can move audio volume and Streaming Quality controls to there.
+        * Great for UI consistency -- not having controls in different places on different tabs.
+    * The Current Group dropdown already exists on other tabs, albeit with a different label.
+        * This being the only way to change groups or view a cycle stream is not the most intuitive thing I've ever come up with.
+    * Profile Status and Schedule status could go in the playback controls bar.  Not friendly to horizontal scaling.
+    * The PTZ controls, Profile Status, and Schedule status could go in a second vertical bar.
+        * Huge waste of screen space I think.
+    * The PTZ controls, Profile Status, and Schedule status could go in a thick horizontal bottom bar.
+        * Huge waste of screen space I think.
+    * The Schedule/Profile status could be condensed to small readouts, and the controls moved to the System Configuration dialog
+        * Or to a Profile/Schedule dialog.
+        * Or to separate Profile and Schedule dialogs.
+    * PTZ controls could appear in a minimizable dialog box only when a PTZ camera is selected.
+        * Minimize to an icon in the playback controls bar or top bar.
+            * Icon should be extremely visible when PTZ controls are available.  Bright/colorful, maybe glowing.  Dim and low contrast when not available.
+    * If I achieve this, and have everything "on one tab" like UI2 has always been, then what?  Is it better this way?  Do I add things to the top bar now that there is no Live View tab?  It already gets really tight on a portrait phone display.
 * Multiple-server support (making the UI able to connect to other Blue Iris instances like UI2 can).
     * Not likely because it would force backwards compatibility and be a burden for ongoing maintenance.
     * I don't think most people would ever use it.
