@@ -19,6 +19,7 @@ This page contains lists of features that I am considering or have considered im
 
 * Show the playback controls in a limited fashion while live viewing on the Alerts/Clips tabs.
     * Possibly show this during live view on any tab, and move the audio volume and Streaming Quality controls to it. 
+        * Alternatively, float relevant controls when pointer is near, as done with Fullscreen button.  Less intrusive this way?
  Increases consistency between UI tabs.
 * Multiple-server support (making the UI able to connect to other Blue Iris instances like UI2 can).
     * Not likely because it would force backwards compatibility and be a burden for ongoing maintenance.
