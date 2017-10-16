@@ -40,6 +40,12 @@ This page contains lists of features that I am considering or have considered im
         * Minimize to an icon in the playback controls bar or top bar.
             * Icon should be extremely visible when PTZ controls are available.  Bright/colorful, maybe glowing.  Dim and low contrast when not available.
     * If I achieve this, and have everything "on one tab" like UI2 has always been, then what?  Is it better this way?  Do I add things to the top bar now that there is no Live View tab?  It already gets really tight on a portrait phone display.
+        * One benefit is you don't have to worry about which tab you are on anymore.  Tabs only control which list you see.
+        * Another benefit: UI consistency.  Each function has its place, no duplication of functionality.
+        * Downside: More clutter.
+        * Downside: UI layout sucks if you don't have recording access.
+            * Speaking of which, a user account without recording access shouldn't have Alerts or Clips tabs, so what will they have?  A Live view tab?  I thought I just hypothetically removed that.
+                * Remove entire concept of tab-based layout, and just treat Alerts/Clips as buttons.
 * Multiple-server support (making the UI able to connect to other Blue Iris instances like UI2 can).
     * Not likely because it would force backwards compatibility and be a burden for ongoing maintenance.
     * I don't think most people would ever use it.
