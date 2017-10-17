@@ -42,6 +42,7 @@ This page contains lists of features that I am considering or have considered im
     * If I achieve this, and have everything "on one tab" like UI2 has always been, then what?  Is it better this way?  Do I add things to the top bar now that there is no Live View tab?  It already gets really tight on a portrait phone display.
         * One benefit is you don't have to worry about which tab you are on anymore.  Tabs only control which list you see.
         * Another benefit: UI consistency.  Each function has its place, no duplication of functionality.
+        * Downside: Changing cameras would always load a clip/alert list, which is more overhead.
         * Downside: More clutter.
         * Downside: UI layout sucks if you don't have recording access.
             * Speaking of which, a user account without recording access shouldn't have Alerts or Clips tabs, so what will they have?  A Live view tab?  I thought I just hypothetically removed that.
