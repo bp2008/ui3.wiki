@@ -12,6 +12,7 @@ This page contains lists of features that I am considering or have considered im
 * Play audio for recordings when H.264 streaming is enabled.
     * Add a volume control to the playback controls bar.
     * Requires assistance from Blue Iris developer, as the modern audio streaming APIs are undocumented.
+* Solve problem where having webcasting disabled for all groups makes the UI behave like you only have one camera.
 
 ## Possible Features
 
