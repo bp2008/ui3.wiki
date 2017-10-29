@@ -9,10 +9,6 @@ This page contains lists of features that I am considering or have considered im
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
 * Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
-* Play audio for recordings when H.264 streaming is enabled.
-    * Add a volume control to the playback controls bar.
-    * Requires assistance from Blue Iris developer, as the modern audio streaming APIs are undocumented.
-* Solve problem where having webcasting disabled for all groups makes the UI behave like you only have one camera.
 
 ## Possible Features
 
@@ -93,3 +89,6 @@ These features, once in a list above, have been completed.
 * Clicking the speaker icon should toggle volume between 0 and its last otherwise-set position.
 * Throttle rapid clip changes to prevent heavy Blue Iris server load.
 * Throttle rapid camera changes to prevent heavy Blue Iris server load.
+* Play audio for recordings when H.264 streaming is enabled.
+    * Add a volume control to the playback controls bar.
+* Solve problem where having webcasting disabled for all groups makes the UI behave like you only have one camera.
