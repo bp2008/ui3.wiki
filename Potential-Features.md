@@ -27,6 +27,7 @@ This page contains lists of features that I am considering or have considered im
 * Mouseover of clip thumbnail causing it to animate a preview of the clip, as seen in UI2.
     * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
+    * Possible interference with hotkeys.
 * Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
 
 ## Finished Features
