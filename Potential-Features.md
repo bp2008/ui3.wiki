@@ -8,9 +8,6 @@ This page contains lists of features that I am considering or have considered im
 
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
-* Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
-* Hide UI elements that can't ever be used by the current user.
-    * Requires support from Blue Iris, indicating which specific permissions are available to the session.
 
 ## Possible Features
 
@@ -61,6 +58,9 @@ These features, once in a list above, have been completed.
     * Move the audio volume and Streaming Quality controls to it.
 * Admin login prompt could pass along a callback method, to refresh panels like the server log, server configuration, full camera list, camera properties without the user having to repeat the action that caused the login prompt.
 * H.264 playback pipeline made to honor frame timestamps for rendering.
+* Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
+* Hide UI elements that can't ever be used by the current user.
+    * Requires support from Blue Iris, indicating which specific permissions are available to the session.
 
 ## Canceled Features
 
