@@ -26,6 +26,23 @@ This page contains lists of features that I am considering or have considered im
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
     * Possible interference with hotkeys.
 * Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
+* Implement a new "Clips" tab that replaces the old "Alerts" and "Clips" tabs
+    * Again, this is just brainstorming.  I may never implement this.
+    * It probably would not contain a live-view frame.  Probably not even a small one.
+    * The left bar would be gone or replaced with different functionality.
+    * Status response.data.alerts number shown as superscript after "Clips" tab title.
+    * Utilize alertlist response.data[x].newalerts somehow to indicate which cameras have new alerts.
+    * Full page layout with vertical scrolling.
+    * Large thumbnails.
+    * Group by Camera
+    * Group by Day or by Day and Hour.
+    * Cameras and/or Days in collapsible sections.
+    * Group [Alerts] by Clip.  e.g. Show one tile per clip, click the clip tile and see the alerts contained within, if any.
+    * Mouse-over preview animations where appropriate.
+        * This would be made reasonably efficient by not having a full video stream open at the same time.
+    * When playing a clip, the video player would overlay, taking over most or all of the space but without clearing the UI state.
+    * UI state should persist when new data is loaded.  It has to be designed with this in mind.
+    * Such a clip-management UI would require different optimizations than the original clip/alert lists.
 
 ## Finished Features
 
