@@ -1,0 +1,6 @@
+Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of course if you take the most obvious route and modify `ui3.js` and `ui3.css` files directly, you would have to re-apply your changes after every update!  To solve this problem, UI3 attemps to load two files which do not exist in releases: `ui3-local-overrides.js` and `ui3-local-overrides.css`.  You can create either or both of these files and place them in the ui3 subdirectory alongside ui3.js and they will be loaded after all the other script and style files, allowing you to conveniently override virtually any default functionality you wish, if you have the skills to do so.
+
+## Example Scripts
+
+[Add a list of cameras to the left bar of the Live View tab.](Camera List)
+
