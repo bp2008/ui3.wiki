@@ -25,7 +25,6 @@ This page contains lists of features that I am considering or have considered im
     * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
     * Possible interference with hotkeys.
-* Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
 * Implement a new "Clips" tab that replaces the old "Alerts" and "Clips" tabs
     * Again, this is just brainstorming.  I may never implement this.
     * It probably would not contain a live-view frame.  Probably not even a small one.
@@ -78,6 +77,7 @@ These features, once in a list above, have been completed.
 * Alert playback should behave like it does in other Blue Iris apps, where Alerts are basically just a bookmark into a clip.
 * Hide UI elements that can't ever be used by the current user.
     * Requires support from Blue Iris, indicating which specific permissions are available to the session.
+* Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
 
 ## Canceled Features
 
