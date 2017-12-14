@@ -6,9 +6,6 @@ This page contains lists of features that I am considering or have considered im
 
 "Planned Features" are those which I intend to implement some day.
 
-* Server-side ptz preset thumbnails that get shared with all users.
-    * Requires server-side ptz preset thumbnails before I can even start.
-
 ## Possible Features
 
 "Possible Features" are those which I may implement eventually, or not.  I have no immediate plans to do any of these things.
@@ -78,6 +75,8 @@ These features, once in a list above, have been completed.
 * Hide UI elements that can't ever be used by the current user.
     * Requires support from Blue Iris, indicating which specific permissions are available to the session.
 * Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
+* Server-side ptz preset thumbnails that get shared with all users.
+    * Requires server-side ptz preset thumbnails before I can even start.
 
 ## Canceled Features
 
