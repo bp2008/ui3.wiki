@@ -13,7 +13,7 @@ f)-d(m)*d(l))/(e(m)*e(l)));q=2451545+(9E-4+(m+q)/(2*w)+D)+.0053*d(r)-.0069*d(2*t
 864E5-.5+2440588-2451545;a=J(b);b=K(b);var c=L(d(a.dec)*d(b.dec)+e(a.dec)*e(b.dec)*e(a.ra-b.ra));c=l(149598E3*d(c),b.dist-149598E3*e(c));a=l(e(a.dec)*d(a.ra-b.ra),d(a.dec)*e(b.dec)-e(a.dec)*d(b.dec)*e(a.ra-b.ra));return{fraction:(1+e(c))/2,phase:.5+.5*c*(0>a?-1:1)/Math.PI,angle:a}};h.getMoonTimes=function(a,b,c,d){a=new Date(a);d?a.setUTCHours(0,0,0,0):a.setHours(0,0,0,0);d=.133*f;for(var e=h.getMoonPosition(a,b,c).altitude-d,k,g,u,p,v,n,q,l,r,t,m=1;24>=m;m+=2){k=h.getMoonPosition(z(a,m),b,c).altitude-
 d;g=h.getMoonPosition(z(a,m+1),b,c).altitude-d;v=(e+g)/2-k;n=(g-e)/2;q=-n/(2*v);l=(v*q+n)*q+k;n=n*n-4*v*k;k=0;0<=n&&(t=Math.sqrt(n)/(2*Math.abs(v)),r=q-t,t=q+t,1>=Math.abs(r)&&k++,1>=Math.abs(t)&&k++,-1>r&&(r=t));1===k?0>e?u=m+r:p=m+r:2===k&&(u=m+(0>l?t:r),p=m+(0>l?r:t));if(u&&p)break;e=g}b={};u&&(b.rise=z(a,u));p&&(b.set=z(a,p));u||p||(b[0<l?"alwaysUp":"alwaysDown"]=!0);return b};"object"===typeof exports&&"undefined"!==typeof module?module.exports=h:"function"===typeof define&&define.amd?define(h):
 window.SunCalc=h})();
-/* UI3 implementation of suncalc */
+/* UI3 sunrise/sunset implementation */
 (function ($)
 {
 	var $sunrisesunset = $('<div class="leftBarBox"></div>');
@@ -57,7 +57,7 @@ window.SunCalc=h})();
 	}
 	BI_CustomEvent.AddListener("ExecJSON_Success", function (e)
 	{
-		if (e.args.cmd === "login" && e.data && e.data.data)
+		if (e.args.cmd === "login" && e.data && e.data.data && e.data.result === "success")
 		{
 			lat = e.data.data.latitude;
 			lon = e.data.data.longitude;
