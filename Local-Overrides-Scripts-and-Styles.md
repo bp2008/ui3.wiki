@@ -2,6 +2,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 
 ## Example Scripts
 
-[[Local Overrides Sample: Camera List]]
+[[Local Overrides Sample: Camera List]]  
 [[Local Overrides Sample: Sunrise/Sunset Calculation]]
 
