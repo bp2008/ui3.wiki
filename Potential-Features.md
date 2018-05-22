@@ -18,8 +18,6 @@ This page contains lists of features that I am considering or have considered im
 * Allow an open clip to remain open even if the clip list no longer contains the clip.
     * I don't think this would be very useful, but after building this, it would become easier to generate URLs that open a specific clip.
 * Have a way to generate a UI3 link that points at a specific clip.
-* Mouseover of clip thumbnail causing it to animate a preview of the clip, as seen in UI2.
-    * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
     * Possible interference with hotkeys.
 * Implement a new "Clips" tab that replaces the old "Alerts" and "Clips" tabs
@@ -77,6 +75,8 @@ These features, once in a list above, have been completed.
 * Add a "help" button to the main menu.  This would load (in a new tab) a help page that documents various UI3 features.
 * Server-side ptz preset thumbnails that get shared with all users.
     * Requires server-side ptz preset thumbnails before I can even start.
+* Mouseover of clip thumbnail causing it to animate a preview of the clip, as seen in UI2.
+    * This requires better support from Blue Iris which will probably never happen.  UI2's implementation is very inefficient with server CPU time.
 
 ## Canceled Features
 
