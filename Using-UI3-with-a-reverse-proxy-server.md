@@ -40,3 +40,6 @@ You may have your proxy server host Blue Iris under a virtual directory, by chan
 
 ## Store-and-forward vs video streaming
 UI3 streams H.264 video through a long-running HTTP request (using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to stream the response).  This streaming method will fail if the proxy server attempts to store-and-forward the response, because this response was designed to be smoothly streamed in realtime.  Fortunately, it is rare for a proxy server to do this by default.
+
+## Content-Security-Policy Header
+UI3 loads video and images with a number of different methods, and some of them can be broken if you configure your proxy server to add a **Content-Security-Policy** header to responses without appropriate directives for UI3.  If you get playback errors or missing thumbnails and such, your browser's developer console will probably tell you what is wrong.  It is easiest to just not inject a **Content-Security-Policy** header.
