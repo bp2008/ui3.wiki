@@ -46,7 +46,7 @@ UI3 loads video and images with a number of different methods, and some of them 
 ```
 Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; img-src 'self' data:;
 ```
-Although it is untested, this may be a betterform:
+Although it is untested, this may be a better form:
 ```
 Content-Security-Policy: default-src 'self'; media-src 'self' blob:; img-src 'self' data:;
 ```
