@@ -2,6 +2,8 @@ This script and style will add a setting to UI Settings which enables the PTZ Pr
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
+![screenshot](https://i.imgur.com/mCBq4yx.jpg) ![screenshot](https://i.imgur.com/WzZQk3p.png) ![screenshot](https://i.imgur.com/aCPQ8qi.jpg)
+
 ## ui3-local-overrides.js
 
 ``` JavaScript
