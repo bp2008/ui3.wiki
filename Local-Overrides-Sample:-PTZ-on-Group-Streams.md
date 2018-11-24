@@ -1,6 +1,6 @@
 This script will enable PTZ controls to be used while viewing a camera group.  Near the top of the script, it is configurable which camera will be controlled when viewing each group stream.
 
-** This script requires a minor API change that was made in UI3 version 63. **
+**This script requires a minor API change that was made in UI3 version 63.**
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
