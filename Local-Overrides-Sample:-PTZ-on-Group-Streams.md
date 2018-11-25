@@ -11,10 +11,10 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 {
 	// This extension enables PTZ controls on group streams (the first camera in the group that has PTZ will be the one that is controlled).
 	var overrideGroupPtzMap = [
-		{ group: "Index", cam: "backyardptz" },
+		{ group: "Index", cam: "frontyardptz" },
 		{ group: "frontyard", cam: "frontyardptz" }
 	];
-	var unmappedGroupsInheritFirstPtz = true;
+	var unmappedGroupsInheritFirstPtz = false;
 
 	// (Part 1) Override camera list loading so we can modify groups to enable ptz on them.
 	BI_CustomEvent.AddListener("ExecJSON_Success", function (e)
@@ -32,7 +32,6 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 				else if (allStreams[i].ptz)
 					ptzCams[allStreams[i].optionValue] = allStreams[i];
 			}
-			console.log(groups);
 
 			for (i = 0; i < groups.length; i++)
 				InheritPTZ(ptzCams, groups[i]);
