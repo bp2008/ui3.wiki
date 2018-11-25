@@ -16,7 +16,7 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 	 */
 	function ModifyPresetButtons()
 	{
-		if (ptzButtons.isEnabledNow())
+		if (settings.ui3_ptz_presets_single_column === "1" && ptzButtons.isEnabledNow())
 		{
 			ptzButtons.Get$PtzPresets().each(function (idx, ele)
 			{
@@ -68,7 +68,8 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 				setTimeout(function ()
 				{
 					// Now we can act.
-					if (e.args.camera === videoPlayer.Loading().image.id)
+					if (e.args.camera === videoPlayer.Loading().image.id
+						|| e.args.camera === videoPlayer.Loading().cam.extPtzId)
 						ModifyPresetButtons();
 				}, 0);
 			}
