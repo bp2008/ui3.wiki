@@ -18,7 +18,7 @@ DB flags field:
 #define BIDBFLAG_ALERT_NOSIGNAL		(1<<18)
 #define BIDBFLAG_ALERT_AUDIO		(1<<19)
 #define BIDBFLAG_ALERT_EXTERNAL		(1<<20)
-#define BIDBFLAG_ALERT_DIO			(1<<21)
+#define BIDBFLAG_ALERT_DIO		(1<<21)
 #define BIDBFLAG_ALERT_GROUP		(1<<22)
 
 BIDBFLAG_ALERT_OFFSETTIME is not an alert, just tells me that the old "kilobyte position" in the file is not used, but time instead.
