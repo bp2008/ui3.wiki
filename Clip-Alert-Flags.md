@@ -1,4 +1,4 @@
-## This is a list of clip/alert flags from the BI developer.
+## This is a list of clip/alert flags from the BI developer as of mid-2018.
 ```
 DB flags field:
 
