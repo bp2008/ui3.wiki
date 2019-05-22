@@ -1,6 +1,6 @@
 You can change any of UI3's CSS styles by using the [[Local Overrides Scripts and Styles]] feature.
 
-UI3 version 72 began using CSS Variables for a large number of colors.  This was done to facilitate restyling the UI to better-match Blue Iris 5, but provides a side-benefit of making it easier to create new visual themes.  By overriding specific variables, you can re-theme UI3 with far less effort and less CSS markup than would have been required previously.
+UI3 version 72 began using [CSS Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) for a large number of colors.  This was done to facilitate restyling the UI to better-match Blue Iris 5, but provides a side-benefit of making it easier to create new visual themes.  By overriding specific variables, you can re-theme UI3 with far less effort and less CSS markup than would have been required previously.
 
 When setting out to create a new theme, it would be a good idea to look at all the current CSS Variables defined at the top of [UI3.css](https://github.com/bp2008/ui3/blob/master/ui3/ui3.css), and use these as a template.
 
