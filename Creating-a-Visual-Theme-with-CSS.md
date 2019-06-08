@@ -26,6 +26,7 @@ As an example, the following CSS could be saved to `ui3-local-overrides.css` in 
 	--audio-loading-color: #F0F000;
 	--audio-error-color: #F00000;
 	--audio-idle-color: var(--button-color);
+	--seek-bar-color: var(--main-highlight-color);
 	/* Dropdowns, Calendar, SquareButtons */
 	--uicontrol-bg-color: transparent;
 	--uicontrol-hover-bg-color: rgba(255,255,255,0.1);
