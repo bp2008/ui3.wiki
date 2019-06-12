@@ -7,4 +7,5 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Mute Events Button in Top Bar]]
 * [[Local Overrides Sample: PTZ Preset Names]]
 * [[Local Overrides Sample: PTZ on Group Streams]]
+* [[Creating a Visual Theme with CSS]]
 
