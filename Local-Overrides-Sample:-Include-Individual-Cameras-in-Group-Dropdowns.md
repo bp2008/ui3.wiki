@@ -23,11 +23,13 @@ $(function ()
 				this.items = [];
 				for (var i = 0; i < data.length; i++)
 				{
-					this.items.push(new DropdownListItem(
-						{
-							text: CleanUpGroupName(data[i].optionDisplay)
-							, id: data[i].optionValue
-						}));
+					console.log(data[i]);
+					if (data[i].group || data[i].isEnabled)
+						this.items.push(new DropdownListItem(
+							{
+								text: CleanUpGroupName(data[i].optionDisplay)
+								, id: data[i].optionValue
+							}));
 				}
 			}
 		});
