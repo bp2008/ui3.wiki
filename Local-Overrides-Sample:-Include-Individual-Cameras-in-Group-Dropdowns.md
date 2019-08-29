@@ -23,7 +23,6 @@ $(function ()
 				this.items = [];
 				for (var i = 0; i < data.length; i++)
 				{
-					console.log(data[i]);
 					if (data[i].group || data[i].isEnabled)
 						this.items.push(new DropdownListItem(
 							{
