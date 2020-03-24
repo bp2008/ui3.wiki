@@ -35,7 +35,7 @@ The example above configures nginx to require HTTP basic authentication (user na
 
 ## Hosting under a virtual directory
 
-Use Blue Iris 5.2.2.3 or later for full support of virtual directories.  Limited support is available in earlier versions, primarily causing issues when logging in or out.
+Use the latest version of Blue Iris 5 for full support of virtual directories.  Limited support is available in earlier versions, primarily causing issues when logging in or out.
 
 You may configure your proxy server to host Blue Iris under a virtual directory by changing the `location /` line of the nginx configuration to something like `location /blueiris`.  Then, you would access Blue Iris by including a virtual directory in the URL: `https://example.com/blueiris`.  If you do this, you should tell Blue Iris about the virtual directory so that its automatic redirect logic can point you at the right place.  In **Blue Iris Options** > **Web server** tab, find the `Virtual` setting.  By default, this has a value of `/` which means there is no virtual directory.  To match the example above, you should enter `/blueiris/` or `blueiris`.
 
