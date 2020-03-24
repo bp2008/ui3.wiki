@@ -41,8 +41,6 @@ You may configure your proxy server to host Blue Iris under a virtual directory 
 
 Virtual directories are only intended to be used with reverse-proxy servers.  The proxy server is supposed to strip out the virtual directory path before forwarding a request to Blue Iris, such that Blue Iris never sees the virtual directory path in an incoming request.
 
-**Warning:** Do not mix virtual directories with physical directories in the URL.  UI3 is normally located at Blue Iris's web server root, `C:\Program Files\Blue Iris 4\www\ui3.htm`.  However if you've made modifications to the UI files and wished to prevent them being overwritten by Blue Iris updates, you might have moved ui3 into a subdirectory. e.g. `C:\Program Files\Blue Iris 4\www\subdir\ui3.htm`.  This will work if you access Blue Iris's web server directly, but if you access via a reverse-proxy server with a virtual directory, then UI3's ability to determine the Base URL will fail and the UI will be unable to load.  To work around this issue, you could teach UI3 what the Base URL is by adding a line to your [ui3-local-overrides script](https://github.com/bp2008/ui3/wiki/Local-Overrides-Scripts-and-Styles) file: `currentServer.remoteBaseURL = "/blueiris/";`
-
 ## Store-and-forward vs video streaming
 UI3 streams H.264 video through a long-running HTTP request (using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to stream the response).  This streaming method will fail if the proxy server attempts to store-and-forward the response, because this response was designed to be smoothly streamed in realtime.  Fortunately, it is rare for a proxy server to do this by default.
 
