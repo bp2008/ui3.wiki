@@ -44,7 +44,7 @@ Then, you would access Blue Iris by including a virtual directory in the URL:
 or
 `https://example.com/blueiris/`
 
-If you do this, you must also tell Blue Iris about the virtual directory so that its automatic redirect logic can point you at the right place.  In **Blue Iris Options** > **Web server** tab, find the `Virtual` setting.  By default, this has a value of `/` which means there is no virtual directory.  To match the example above, you should enter `/blueiris/` or `blueiris`.  *Again, be careful with usage of `/`.*
+You must also tell Blue Iris about the virtual directory so that its automatic redirect logic can point you at the right place.  In **Blue Iris Settings** > **Web server** tab, find the `Virtual` setting.  By default, this has a value of `/` which means there is no virtual directory.  To match the example above, you should enter `/blueiris/` or `blueiris`.  *Again, be careful with usage of `/`.*
 
 Virtual directories are only intended to be used with reverse-proxy servers.  The proxy server is supposed to strip out the virtual directory path before forwarding a request to Blue Iris, such that Blue Iris never sees the virtual directory path in an incoming request.
 
