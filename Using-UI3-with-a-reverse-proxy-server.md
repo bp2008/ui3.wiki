@@ -10,8 +10,8 @@ https://ipcamtalk.com/threads/blue-iris-ui3.23528/page-37#post-271159
 server {
   listen                    443 ssl;
   server_name               hostname.com;
-  auth_basic                "Username and Password Required";
-  auth_basic_user_file      /etc/nginx/.htpasswd;
+  #auth_basic                "Username and Password Required";
+  #auth_basic_user_file      /etc/nginx/.htpasswd;
   proxy_set_header          X-Forwarded-For $remote_addr;
 
   ssl                       on;
