@@ -5,13 +5,13 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 ### Put in ui3-local-overrides.js
 ``` js
 // UI3 Local Overrides Sample - Network Delay Triggers Video Restart
-var maximumDelay = 3000; // milliseconds
+var maximumNetworkDelay = 3000; // milliseconds
 setInterval(function ()
 {
 	var h264_player = videoPlayer.GetPlayerObject();
 	if (h264_player)
 	{
-		if (h264_player.GetNetworkDelay() > maximumDelay)
+		if (h264_player.GetNetworkDelay() > maximumNetworkDelay)
 		{
 			console.log("Refreshing video stream because of high network delay");
 			videoPlayer.RefreshVideoStream();
