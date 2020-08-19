@@ -9,5 +9,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: PTZ on Group Streams]]
 * [[Local Overrides Sample: Include Individual Cameras in Group Dropdowns]]
 * [[Local Overrides Sample: Network Delay Triggers Video Restart]]
+* [[Local Overrides Sample: Replace Playback Speed Options]]
 * [[Creating a Visual Theme with CSS]]
 
