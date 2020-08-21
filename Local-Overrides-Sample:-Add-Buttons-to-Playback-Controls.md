@@ -2,7 +2,7 @@ This script will add some buttons to the playback controls bar below clips.
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
-In this example script, we add buttons to skip back 10 frames, forward 10 frames, ahead 1 second, and forward 1 second.  Additionally, hotkeys are created for the latter two.
+In this example script, we add buttons to skip back 10 frames, ahead 10 frames, back 1 second, and ahead 1 second.  Additionally, hotkeys are created for the latter two.
 
 ## ui3-local-overrides.js
 
