@@ -1,4 +1,4 @@
-This sample demonstrates how to change the video resolution in a camera's metadata, causing it to be rendered at a different aspect ratio.  Affects Live view only.
+This sample demonstrates how to change the video resolution in a camera's metadata, causing it to be rendered at a different aspect ratio.  **Affects Live view only.**
 
 This sample requires the Digital Zoom setting "At 1x zoom, match resolution of:" to be set to "Camera", which is the default value.
 
