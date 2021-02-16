@@ -1,4 +1,4 @@
-This sample demonstrates how to change the video resolution in a camera's metadata, causing it to be rendered at a different aspect ratio.
+This sample demonstrates how to change the video resolution in a camera's metadata, causing it to be rendered at a different aspect ratio.  The example code adjusts clips and cameras with resolution `960x1080` to make them render at `1920x1080`.  The example code also shows how to override the resolution based on a camera's short name.
 
 This sample requires the Digital Zoom setting "At 1x zoom, match resolution of:" to be set to "Camera", which is the default value.
 
