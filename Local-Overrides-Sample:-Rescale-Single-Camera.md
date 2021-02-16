@@ -50,7 +50,7 @@ BI_CustomEvent.AddListener("ClipList_Loaded", function (lastResponse)
 		var res = ClipRes(clip.res);
 		if (res.valid && res.width === 960 && res.height === 1080)
 		{
-			res = "1920x1080";
+			clip.res = "1920x1080";
 		}
 		
 		if (clip.camera === "porcha")
