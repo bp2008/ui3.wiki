@@ -4,6 +4,9 @@ This sample requires the Digital Zoom setting "At 1x zoom, match resolution of:"
 
 **This sample works best with UI3-141 or newer.**
 
+Caveats:
+* Does not affect all UI elements that display imagery, only the main video player.
+
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
 ## ui3-local-overrides.js
