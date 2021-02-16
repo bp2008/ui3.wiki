@@ -18,8 +18,15 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 // This sample requires the Digital Zoom setting "At 1x zoom, match resolution of:" to be set to "Camera", which is the default value.
 // This sample works best with UI3-141 or newer.
 
-// Adjust camera metadata
-BI_CustomEvent.AddListener("CameraListLoaded", function (lastResponse)
+BI_CustomEvent.AddListener("ExecJSON_Success", function (eventArgs)
+{
+	if (eventArgs.args.cmd === "camlist")
+		EditCameraList(eventArgs.data);
+	else if (eventArgs.args.cmd === "cliplist" || eventArgs.args.cmd === "alertlist")
+		EditClipList(eventArgs.data);
+});
+
+function EditCameraList(lastResponse)
 {
 	var allCams = lastResponse.data;
 	for (var i = 0; i < allCams.length; i++)
@@ -29,6 +36,15 @@ BI_CustomEvent.AddListener("CameraListLoaded", function (lastResponse)
 		if (cam.width === 960 && cam.height === 1080)
 		{
 			cam.width = 1920;
+
+			if (cam.rects)
+			{
+				for (var n = 0; n < cam.rects.length; n++)
+				{
+					cam.rects[n][0] *= 2;
+					cam.rects[n][2] *= 2;
+				}
+			}
 		}
 
 		if (cam.optionValue === "porcha")
@@ -37,26 +53,25 @@ BI_CustomEvent.AddListener("CameraListLoaded", function (lastResponse)
 			cam.height = 480;
 		}
 	}
-});
+}
 
-// Adjust clip metadata
-BI_CustomEvent.AddListener("ClipList_Loaded", function (lastResponse)
+function EditClipList(lastResponse)
 {
-	var allClips = clipLoader.GetClips();
+	var allClips = lastResponse.data;
 	for (var i = 0; i < allClips.length; i++)
 	{
 		var clip = allClips[i];
 
-		var res = ClipRes(clip.res);
+		var res = new ClipRes(clip.res);
 		if (res.valid && res.width === 960 && res.height === 1080)
 		{
 			clip.res = "1920x1080";
 		}
-		
+
 		if (clip.camera === "porcha")
 		{
 			clip.res = "640x480";
 		}
 	}
-});
+};
 ```
