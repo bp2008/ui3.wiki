@@ -12,5 +12,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Replace Playback Speed Options]]
 * [[Local Overrides Sample: Add Buttons to Playback Controls]]
 * [[Local Overrides Sample: Rescale Single Camera]]
+* [[Local Overrides Sample: Disable the Idle Timeout]]
 * [[Creating a Visual Theme with CSS]]
 
