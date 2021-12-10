@@ -3,7 +3,7 @@ UI3 is compatible with reverse-proxy servers, however setting one up is not alwa
 ## Example nginx configuration
 [Nginx](https://www.nginx.com/) is commonly used as a reverse proxy server due to its high performance and popularity.
 
-Here is an example nginx configuration.
+Here is an example nginx configuration:
 
 ``` nginx
 server {
