@@ -38,11 +38,11 @@ This page contains lists of features that I am considering or have considered im
 
 These features, once in a list above, have been completed.
 
+* Timeline control.  Simplified format at first.  Maybe show the current day, the last 24 hours, or the currently loaded time range.  Selecting a time will scroll the clip list (and begin playback of the most appropriate clip?)
+    * Added complexity and screen-space usage, not necessarily useful without multi-clip simultaneous playback because the clip list is already a sort of timeline.
 * Allow an open clip to remain open even if the clip list no longer contains the clip.
     * I don't think this would be very useful, but after building this, it would become easier to generate URLs that open a specific clip.
 * Have a way to generate a UI3 link that points at a specific clip.
-* Timeline control.  Simplified format at first.  Maybe show the current day, the last 24 hours, or the currently loaded time range.  Selecting a time will scroll the clip list (and begin playback of the most appropriate clip?)
-    * Added complexity and screen-space usage, not necessarily useful without multi-clip simultaneous playback because the clip list is already a sort of timeline.
 * Single-click in the clip player does play/pause.  Double-click enters fullscreen mode.  Single-click action only occurs after double-click timer expires unfulfilled.  See YouTube player behavior.
 * Dialogs that can use keyboard input should suppress other UI3 hotkeys.
 * Deletion failure for single clips could be handled better.
