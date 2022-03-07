@@ -13,11 +13,6 @@ This page contains lists of features that I am considering or have considered im
 * Multiple-server support (making the UI able to connect to other Blue Iris instances like UI2 can).
     * Not likely because it would force backwards compatibility and be a burden for ongoing maintenance.
     * I don't think most people would ever use it.
-* Timeline control.  Simplified format at first.  Maybe show the current day, the last 24 hours, or the currently loaded time range.  Selecting a time will scroll the clip list (and begin playback of the most appropriate clip?)
-    * Added complexity and screen-space usage, not necessarily useful without multi-clip simultaneous playback because the clip list is already a sort of timeline.
-* Allow an open clip to remain open even if the clip list no longer contains the clip.
-    * I don't think this would be very useful, but after building this, it would become easier to generate URLs that open a specific clip.
-* Have a way to generate a UI3 link that points at a specific clip.
 * Yes/No dialogs could perhaps respond to 'y' and 'n' and escape keys, and simple confirmation dialogs could respond to enter / escape.
     * Possible interference with hotkeys.
 * Implement a new "Clips" tab that replaces the old "Alerts" and "Clips" tabs
@@ -37,11 +32,17 @@ This page contains lists of features that I am considering or have considered im
     * When playing a clip, the video player would overlay, taking over most or all of the space but without clearing the UI state.
     * UI state should persist when new data is loaded.  It has to be designed with this in mind.
     * Such a clip-management UI would require different optimizations than the original clip/alert lists.
+    * NOTE FROM UI3 SOURCE - Moved to wiki on 2022-03-07 - Advanced canvas-based clip list viewer.  It should use the entire video playback area (maybe hide the left bar too), be zoomable, and very responsive.  Navigate by keyboard or click-and-drag with inertia. Clips arranged like a timeline, with thumbnails moving across the screen horizontally (left = older, right = newer) with dotted vertical lines every minute/hour etc.  Each camera its own row.
 
 ## Finished Features
 
 These features, once in a list above, have been completed.
 
+* Allow an open clip to remain open even if the clip list no longer contains the clip.
+    * I don't think this would be very useful, but after building this, it would become easier to generate URLs that open a specific clip.
+* Have a way to generate a UI3 link that points at a specific clip.
+* Timeline control.  Simplified format at first.  Maybe show the current day, the last 24 hours, or the currently loaded time range.  Selecting a time will scroll the clip list (and begin playback of the most appropriate clip?)
+    * Added complexity and screen-space usage, not necessarily useful without multi-clip simultaneous playback because the clip list is already a sort of timeline.
 * Single-click in the clip player does play/pause.  Double-click enters fullscreen mode.  Single-click action only occurs after double-click timer expires unfulfilled.  See YouTube player behavior.
 * Dialogs that can use keyboard input should suppress other UI3 hotkeys.
 * Deletion failure for single clips could be handled better.
