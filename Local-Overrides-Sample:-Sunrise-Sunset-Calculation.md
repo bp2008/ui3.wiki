@@ -4,6 +4,7 @@ To learn more about ui3-local-overrides.js, see: [[Local Overrides Scripts and S
 
 This script utilizes https://github.com/mourner/suncalc for Sunrise and Sunset calculations.
 
+## ui3-local-overrides.js
 ``` JavaScript
 /* mourner/suncalc is licensed under the BSD 2-Clause "Simplified" License */
 (function(){function x(a){return new Date(864E5*(a+.5-2440588))}function E(a,b){return l(d(a)*e(y)-A(b)*d(y),e(a))}function B(a,b){return F(d(b)*e(y)+e(b)*d(y)*d(a))}function G(a,b,c){return l(d(a),e(a)*d(b)-A(c)*e(b))}function H(a,b,c){return F(d(b)*d(c)+e(b)*e(c)*e(a))}function I(a){var b=f*(1.9148*d(a)+.02*d(2*a)+3E-4*d(3*a));return a+b+102.9372*f+w}function J(a){a=I(f*(357.5291+.98560028*a));return{dec:B(a,0),ra:E(a,0)}}function K(a){var b=f*(134.963+13.064993*a),c=f*(93.272+13.22935*a);a=f*(218.316+
