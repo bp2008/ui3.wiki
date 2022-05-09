@@ -1,4 +1,4 @@
-This script makes it so that 3D Positioning mode gets enabled automatically whenever switching to a camera that supports it.
+This script makes it so that 3D Positioning mode gets enabled automatically whenever switching to a PTZ camera that supports it.
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
