@@ -2,6 +2,7 @@ This script makes it so that 3D Positioning mode gets enabled automatically when
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
+## ui3-local-overrides.js
 ```js
 BI_CustomEvent.AddListener("OpenVideo", function (loading)
 {
