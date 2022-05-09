@@ -2,6 +2,7 @@ If this script is pasted into your `ui3-local-overrides.js` file, it will add a 
 
 To learn more about ui3-local-overrides.js, see: [[Local Overrides Scripts and Styles]]
 
+## ui3-local-overrides.js
 ``` JavaScript
 (function ()
 {
