@@ -2,6 +2,7 @@ This script makes it so that left clicking the video player when a camera is max
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
+## ui3-local-overrides.js
 ```js
 BI_CustomEvent.AddListener("UI_Loading_End", function ()
 {
