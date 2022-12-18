@@ -19,3 +19,22 @@ setInterval(function ()
 	}
 }, 1000);
 ```
+
+
+### Alternative script, restarts if either player delay or network delay are past the limit.
+``` js
+// UI3 Local Overrides Sample - Network Delay Triggers Video Restart
+var maximumNetworkDelay = 3000; // milliseconds
+setInterval(function ()
+{
+	var h264_player = videoPlayer.GetPlayerObject();
+	if (h264_player)
+	{
+		if (h264_player.GetNetworkDelay() > maximumNetworkDelay || h264_player.GetBufferedTime() > maximumNetworkDelay)
+		{
+			console.log("Refreshing video stream because of high network delay");
+			videoPlayer.RefreshVideoStream();
+		}
+	}
+}, 1000);
+```
