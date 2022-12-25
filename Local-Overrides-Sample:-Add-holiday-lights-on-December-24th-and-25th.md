@@ -15,7 +15,7 @@ $(function ()
 	var holidayDays = { 24: true, 25: true };
 	var numberOfLights = 75;
 
-	var addLightsToTop = true;
+	var addLightsToTop = false;
 	var addLightsToSidebar = false;
 	var addLightsToVideoPlayer = true;
 	var addLightsToAboutWindow = true;
