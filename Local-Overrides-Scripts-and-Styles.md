@@ -20,4 +20,4 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 
 ## Avoiding caching issues
 
-If you modify an existing local overrides file, then to get the changes to load you need to either clear browser caches or find `ui_version` in the `ui3.htm` file, and change its value to be unique (e.g. `"226"` --> `"226-u1"`) as this will cause all new files to be loaded. Take care to avoid setting a number that belongs to a past or future UI3 release (e.g. `"200"` or `"300"`) as that could cause problems for you later.
+If you modify an existing local overrides file, then to get the changes to load you need to either clear browser caches or find `ui_version` in the `ui3.htm` file, and change its value to be unique.  For example if your `ui_version` is `"226"`, change it to `"226-u1"`.  This will cause your browser to request new copies of all supporting files, cached as belonging to version `226-u1`. Take care to avoid changing `ui_version` to a number that belongs to a past or future UI3 release (e.g. `"200"` or `"300"`) as that could cause problems for you later.
