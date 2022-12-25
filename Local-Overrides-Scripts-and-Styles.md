@@ -18,3 +18,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Add holiday lights on December 24th and 25th]]
 * [[Creating a Visual Theme with CSS]]
 
+## Avoiding caching issues
+
+If you modify an existing local overrides file, then to get the changes to load you need to either clear browser caches or find `ui_version` in the `ui3.htm` file, and change its value to be unique (e.g. `"226"` --> `"226-u1"`) as this will cause all new files to be loaded. Take care to avoid setting a number that belongs to a past or future UI3 release (e.g. `"200"` or `"300"`) as that could cause problems for you later.
