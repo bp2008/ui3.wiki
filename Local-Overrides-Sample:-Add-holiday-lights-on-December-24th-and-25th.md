@@ -13,10 +13,13 @@ $(function ()
 	var holidayDays = { 24: true, 25: true };
 	var numberOfLights = 75;
 
-	var addLightsToTop = false;
+	var addLightsToTop = true;
 	var addLightsToSidebar = false;
 	var addLightsToVideoPlayer = true;
 	var addLightsToAboutWindow = true;
+
+	var lightsBehindVideo = false; // If true, the light string in the video player will not overlap the video
+	var lightsOpacity = 1.0; // Decimal number between 0 and 1, e.g. 0 or 0.5 or 1.0
 	// End configuration
 
 	var now = new Date();
@@ -25,6 +28,8 @@ $(function ()
 		return;
 
 	$("body").append(getLightStringStyles());
+	if (lightsBehindVideo)
+		$("body").append('<style type="text/css">#layoutbody > .lightrope { z-index: 0; }</style>');
 
 	if (addLightsToTop)
 		$("body").prepend(getLightString());
@@ -71,6 +76,7 @@ $(function ()
 			+ "  padding: 0;"
 			+ "  pointer-events: none;"
 			+ "  width: 100%;"
+			+ "  opacity: " + lightsOpacity + ";"
 			+ "}"
 			+ ".lightrope li {"
 			+ "  position: relative;"
