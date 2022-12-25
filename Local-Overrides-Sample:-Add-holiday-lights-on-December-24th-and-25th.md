@@ -2,6 +2,8 @@ This script adds virtual Christmas lights to the UI on December 24th and 25th.  
 
 The HTML and CSS markup for the lights was adapted from here: https://codepen.io/tobyj/pen/QjvEex
 
+![image](https://user-images.githubusercontent.com/5639911/209459491-6f07e804-66b1-4be8-84e7-d8cb733c1d69.png)
+
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
 ## ui3-local-overrides.js
