@@ -16,7 +16,7 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Automatically enable 3D Positioning mode]]
 * [[Local Overrides Sample: Left click no longer returns to group]]
 * [[Local Overrides Sample: Add holiday lights on December 24th and 25th]]
-* [[Local Overrides Sample: Add hotkeys for switching cameras]]
+* [[Local Overrides Sample: Add Hotkeys for Switching Cameras]]
 * [[Creating a Visual Theme with CSS]]
 
 ## Avoiding caching issues
