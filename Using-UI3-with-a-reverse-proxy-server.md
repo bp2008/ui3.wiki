@@ -66,7 +66,7 @@ UI3 streams H.264 video through a long-running HTTP request (using the [Fetch AP
 The example configuration above sets some nginx options `proxy_buffering off;` and `tcp_nodelay on;` to keep streaming smooth with minimal delay.
 
 ## Content-Security-Policy Header
-UI3 loads video and images with a number of different methods, and some of them can be broken if you configure your proxy server to add a **Content-Security-Policy** header to responses without appropriate directives for UI3.  If you get playback errors or missing thumbnails and such, your browser's developer console will probably tell you what is wrong.  However it is also possible for the failures to be silent if they happened within a 3rd-party library that swallows error messages.  It is easiest to just not inject a **Content-Security-Policy** header.  That said, this works:
+UI3 loads video and images with a number of different methods, and some of them can be broken if you configure your proxy server to add a **Content-Security-Policy** header to responses without appropriate directives for UI3.  If you get playback errors or missing thumbnails and such, your browser's developer console will probably tell you what is wrong.  However it is also possible for the failures to be silent if they happened within a 3rd-party library that swallows error messages.  It is easiest to just not inject a **Content-Security-Policy** header.  That said, this appears to work, although I have not exhaustively tested with it:
 ```
 Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; img-src 'self' data:;
 ```
