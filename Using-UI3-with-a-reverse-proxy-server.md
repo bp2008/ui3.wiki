@@ -66,11 +66,8 @@ UI3 streams H.264 video through a long-running HTTP request (using the [Fetch AP
 The example configuration above sets some nginx options `proxy_buffering off;` and `tcp_nodelay on;` to keep streaming smooth with minimal delay.
 
 ## Content-Security-Policy Header
-UI3 loads video and images with a number of different methods, and some of them can be broken if you configure your proxy server to add a **Content-Security-Policy** header to responses without appropriate directives for UI3.  If you get playback errors or missing thumbnails and such, your browser's developer console will probably tell you what is wrong.  It is easiest to just not inject a **Content-Security-Policy** header.  That said, I've been told this works:
+UI3 loads video and images with a number of different methods, and some of them can be broken if you configure your proxy server to add a **Content-Security-Policy** header to responses without appropriate directives for UI3.  If you get playback errors or missing thumbnails and such, your browser's developer console will probably tell you what is wrong.  However it is also possible for the failures to be silent if they happened within a 3rd-party library that swallows error messages.  It is easiest to just not inject a **Content-Security-Policy** header.  That said, this works:
 ```
 Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; img-src 'self' data:;
 ```
-Although it is untested, this may be a better form:
-```
-Content-Security-Policy: default-src 'self'; media-src 'self' blob:; img-src 'self' data:;
-```
+Notably, the Vue.js framework used by the Timeline requires the `unsafe-eval` directive, otherwise UI3 will fail to start because the Timeline fails to load with no error message.
