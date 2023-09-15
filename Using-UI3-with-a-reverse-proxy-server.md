@@ -1,4 +1,10 @@
-UI3 is compatible with reverse-proxy servers, however setting one up is not always trivial.
+UI3 is fully compatible with reverse-proxy servers as long as they are configured correctly.
+
+# WebProxy
+
+I have written a reverse proxy server called [WebProxy](https://github.com/bp2008/WebProxy) which is fully configurable via a web-based graphical user interface.  It can also manage LetsEncrypt certificate creation and renewal with no third-party tools required.
+
+# nginx
 
 ## Example nginx configuration
 [Nginx](https://www.nginx.com/) is commonly used as a reverse proxy server due to its high performance and popularity.
