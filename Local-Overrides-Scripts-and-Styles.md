@@ -2,6 +2,7 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 
 ## Example Scripts
 
+* [[Creating a Visual Theme with CSS]]
 * [[Local Overrides Sample: Add Buttons to Playback Controls]]
 * [[Local Overrides Sample: Add holiday lights on December 24th and 25th]]
 * [[Local Overrides Sample: Add Hotkeys for Switching Cameras]]
@@ -18,7 +19,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Rescale Single Camera]]
 * [[Local Overrides Sample: Show the "Change Group" button in playback controls on all tabs of the UI]]
 * [[Local Overrides Sample: Sunrise Sunset Calculation]]
-* [[Creating a Visual Theme with CSS]]
 
 ## Avoiding caching issues
 
