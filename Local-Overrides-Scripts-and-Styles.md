@@ -11,6 +11,7 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Disable the Idle Timeout]]
 * [[Local Overrides Sample: Include Individual Cameras in Group Dropdowns]]
 * [[Local Overrides Sample: Left click no longer returns to group]]
+* [[Local Overrides Sample: Manipulate UI3 loading failure handling]]
 * [[Local Overrides Sample: Mute Events Button in Top Bar]]
 * [[Local Overrides Sample: Network Delay Triggers Video Restart]]
 * [[Local Overrides Sample: PTZ on Group Streams]]
