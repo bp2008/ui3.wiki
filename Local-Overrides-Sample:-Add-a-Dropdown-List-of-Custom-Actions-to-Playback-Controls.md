@@ -1,10 +1,10 @@
-**This script requires UI3-257 for the "DropdownBoxes_Initializing" custom event, in order to hook into the dropdown box initialization code at the proper time.**
-
 This script will add a dropdown list to the playback controls bar at the bottom of the video player, containing custom dropdown list items you can click to perform custom actions.
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
 Modify the `customActions` array near the top of this script so the actions do something useful!
+
+**This script requires UI3-257 or newer for the "DropdownBoxes_Initializing" custom event, in order to hook into the dropdown box initialization code at the proper time.**
 
 ## ui3-local-overrides.js
 
