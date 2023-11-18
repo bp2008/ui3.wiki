@@ -4,7 +4,7 @@ To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styl
 
 Modify the `customActions` array near the top of this script so the actions do something useful!
 
-**This script requires UI3-257 or newer for the "DropdownBoxes_Initializing" custom event, in order to hook into the dropdown box initialization code at the proper time.**
+**This script requires [UI3-257](https://github.com/bp2008/ui3/releases/tag/257) or newer for the "DropdownBoxes_Initializing" custom event, in order to hook into the dropdown box initialization code at the proper time.**
 
 ## ui3-local-overrides.js
 
