@@ -1,4 +1,4 @@
-** Requires UI3-257 **
+**This script requires UI3-257 for the "DropdownBoxes_Initializing" custom event, in order to hook into the dropdown box initialization code at the proper time.**
 
 This script will add a dropdown list to the playback controls bar at the bottom of the video player, containing custom dropdown list items you can click to perform custom actions.
 
