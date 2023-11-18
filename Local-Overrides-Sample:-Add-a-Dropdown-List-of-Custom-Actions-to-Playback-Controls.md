@@ -1,3 +1,5 @@
+** Requires UI3-257 **
+
 This script will add a dropdown list to the playback controls bar at the bottom of the video player, containing custom dropdown list items you can click to perform custom actions.
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
