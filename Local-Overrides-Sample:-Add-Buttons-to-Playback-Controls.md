@@ -1,4 +1,4 @@
-This script will add some buttons to the playback controls bar below clips.
+This script will add some buttons to the playback controls bar at the bottom of the video player.  These buttons specifically are only shown when not viewing live video.
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
