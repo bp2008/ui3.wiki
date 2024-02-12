@@ -10,6 +10,8 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Automatically enable 3D Positioning mode]]
 * [[Local Overrides Sample: Camera List]]
 * [[Local Overrides Sample: Disable the Idle Timeout]]
+* [[Local Overrides Sample: Hide some Main Menu items from non-admin users]]
+* [[Local Overrides Sample: Hide some UI Settings from non‐admin users]]
 * [[Local Overrides Sample: Include Individual Cameras in Group Dropdowns]]
 * [[Local Overrides Sample: Left click no longer returns to group]]
 * [[Local Overrides Sample: Manipulate UI3 loading failure handling]]
