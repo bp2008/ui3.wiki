@@ -10,7 +10,8 @@ To learn more about ui3-local-overrides.js, see: [[Local Overrides Scripts and S
 
     var myCss = InjectStyleBlock("");
 
-    // We've just injected an empty `<style type="text/css"></style>` element into the DOM.  `myCss` is a function you can call and pass in a string of CSS markup to assign to the style element.
+    // We've just injected an empty `<style type="text/css"></style>` element into the DOM.
+    // `myCss` is a function you can call and pass in a string of CSS markup to assign to the style element.
 
     // First, make sure each menu item has a predictable unique CSS class
     BI_CustomEvent.AddListener("DropdownBoxes_Initializing", function (dropdownBoxes)
