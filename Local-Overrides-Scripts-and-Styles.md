@@ -23,6 +23,7 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Rescale Single Camera]]
 * [[Local Overrides Sample: Show the "Change Group" button in playback controls on all tabs of the UI]]
 * [[Local Overrides Sample: Sunrise Sunset Calculation]]
+* [[Local Overrides Sample: Unmute Audio]]
 
 ## Avoiding caching issues
 
