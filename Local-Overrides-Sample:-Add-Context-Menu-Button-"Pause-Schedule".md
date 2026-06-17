@@ -2,6 +2,8 @@ This script will add a button to the end of the context menu for live cameras.  
 
 To learn more about ui3-local-overrides, see: [[Local Overrides Scripts and Styles]]
 
+*Requires UI3-236 or later*
+
 ## ui3-local-overrides.js
 
 ``` JavaScript
