@@ -6,7 +6,7 @@ This page documents a proposed addition to the Blue Iris JSON API: an administra
 `updatecheck` command that returns the information Blue Iris already collects when it checks
 for updates, in a structured JSON form.
 
-UI3 **already implements the client side** of this feature since Ui3-332. A "Check for Updates" button in
+UI3 **already implements the client side** of this feature since UI3-332. A "Check for Updates" button in
 **Server Control** opens a "Blue Iris News and Updates" dialog modeled on the one in the Blue
 Iris console. Until Blue Iris implements `updatecheck`, that dialog shows a limited fallback
 based on the `newversion` string already present in the login response, along with a link to
