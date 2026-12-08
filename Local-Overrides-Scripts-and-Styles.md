@@ -9,7 +9,6 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Add holiday lights on December 24th and 25th]]
 * [[Local Overrides Sample: Add Hotkeys for Switching Cameras]]
 * [[Local Overrides Sample: Automatically enable 3D Positioning mode]]
-* [[Local Overrides Sample: Camera List]]
 * [[Local Overrides Sample: Context menu button to open alert or clip on timeline]]
 * [[Local Overrides Sample: Disable the Idle Timeout]]
 * [[Local Overrides Sample: Hide some Main Menu items from non‐admin users]]
