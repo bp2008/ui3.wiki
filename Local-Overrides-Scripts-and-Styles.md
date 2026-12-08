@@ -10,6 +10,7 @@ Experienced web developers can extend UI3 with custom JavaScript and CSS.  Of co
 * [[Local Overrides Sample: Add Hotkeys for Switching Cameras]]
 * [[Local Overrides Sample: Automatically enable 3D Positioning mode]]
 * [[Local Overrides Sample: Camera List]]
+* [[Local Overrides Sample: Context menu button to open alert clip on timeline]]
 * [[Local Overrides Sample: Disable the Idle Timeout]]
 * [[Local Overrides Sample: Hide some Main Menu items from non‐admin users]]
 * [[Local Overrides Sample: Hide some UI Settings from non‐admin users]]
